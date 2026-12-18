@@ -11,5 +11,7 @@ resource "azurerm_virtual_network" "vnet" {
     address_space = ["10.24.0.0/16"]
     tags = {
         purpose = "terraform-git-demo"
+        git = true
+        env = "devenv"
     }
 }
